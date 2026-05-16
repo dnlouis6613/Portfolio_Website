@@ -53,9 +53,11 @@ button.secondary {
 button.secondary p {
   font-size: 15px;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .container {
+  padding: 0 24px;
   max-width: 1280px; /* Limit content width on large screens */
   margin: 0 auto; /* Center the container */
 }
@@ -65,4 +67,149 @@ button.secondary p {
 }
 
 #hero h5 {
+  font-size: 52px;
+  font-weight: semibold;
+}
+
+#hero h1 {
+  font-size: 85px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+#hero .desc {
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--color-text-secondary);
+  margin-bottom: 14px;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  padding: 14px 0;
+  box-shadow: 0px 12px 24px -4px #919eab1f;
+  box-shadow: 0px 0px 2px 0px #919eab33;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#hero {
+  padding-top: 76px;
+}
+
+.wrap-content {
+  padding: 64px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-info {
+  width: 45%;
+}
+
+.wrap-content img {
+  width: 45%;
+}
+
+#about {
+  background-color: var(--color-primary-light);
+  padding-top: 64px;
+}
+
+#about .wrap-content {
+  flex-direction: row;
+}
+
+#about h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+#about h2 .primary {
+  color: var(--color-primary);
+}
+
+#about h2 .secondary {
+  color: var(--color-secondary);
+}
+
+#about img {
+  width: 40%;
+  border-radius: 12px;
+  background-color: var(--color-primary-light);
+}
+
+.about-info {
+  width: 50%;
+  padding-left: 40px;
+}
+
+.about-desc {
+  font-size: 18px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.detail-item .label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.detail-item .value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+}
+
+.social-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-4px);
+}
+
+.social-icon img {
+  width: 48px;
+  height: 48px;
 }
